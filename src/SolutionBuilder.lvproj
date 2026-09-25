@@ -56,8 +56,8 @@
 		</Item>
 		<Item Name="CLI" Type="Folder">
 			<Item Name="Dependencies" Type="Folder">
-				<Item Name="CoreOperation.lvclass" Type="LVClass" URL="/C/Program Files (x86)/National Instruments/Shared/LabVIEW CLI/Operations/CoreOperation/CoreOperation.lvclass"/>
-				<Item Name="Logger.lvclass" Type="LVClass" URL="/C/Program Files (x86)/National Instruments/Shared/LabVIEW CLI/Operations/Utilities/Logger/Logger.lvclass"/>
+				<Item Name="CoreOperation.lvclass" Type="LVClass" URL="../../../../../../../Program Files (x86)/National Instruments/Shared/LabVIEW CLI/Operations/CoreOperation/CoreOperation.lvclass"/>
+				<Item Name="Logger.lvclass" Type="LVClass" URL="../../../../../../../Program Files (x86)/National Instruments/Shared/LabVIEW CLI/Operations/Utilities/Logger/Logger.lvclass"/>
 			</Item>
 			<Item Name="BuildSolution.lvclass" Type="LVClass" URL="../CLI/BuildSolution.lvclass"/>
 		</Item>
