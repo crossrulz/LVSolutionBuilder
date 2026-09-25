@@ -19,6 +19,7 @@
 *.dgml
 *.incrb
 *.log
+*.UserState
 
 # Objects directory
 obj/
