@@ -88,10 +88,10 @@ This tool is maintained using:
 
 |Name|Version|
 |---|---|
-|LabVIEW 2019|19.0.1f3|
-|LabVIEW Real-Time Module`*`|2019 f1|
-|NI CompactRIO`*`|19.6|
-|NI LabVIEW Command Line Interface`**`|2.1|
+|LabVIEW 2020|2020 SP1 f7|
+|LabVIEW Real-Time Module`*`|2020|
+|NI CompactRIO`*`|2023Q4|
+|NI LabVIEW Command Line Interface`**`|26.3|
 
 > `*` These modules only installed to test multi-target build support and are __not required__ for the tool to work as expected.
 
@@ -324,7 +324,7 @@ Solution Builder can be operated on through its user interface or [by command-li
 <tr><td style="text-align:center;font-weight:bold">Example</td><td style="text-align:center;font-weight:bold">Explanation</td></tr>
 <tr><td>C:\This\Folder</td><td>Folder containing .lvproj files (all files will be processed as one)</td></tr>
 <tr><td>C:\This\Folder\Project.lvproj</td><td>A single .lvproj file (only this file will be processed)</td></tr>
-<tr><td>C:\This\Folder\solution file.slnfile</td><td>A file (the extension is ignored) listing the projects to build and any associated pre-built PPLs needed to build the projects.)</td></tr>
+<tr><td>C:\This\Folder\solution file.slnfile</td><td>A file (the extension is ignored) listing the projects to build and any associated pre-built PPLs needed to build the projects.</td></tr>
 </table>
 
 * __Log file path__ : Path to the file containing log information regarding decisions to rebuild an item or skip it because a previous build was deemed sufficient.
@@ -502,20 +502,5 @@ There are a few ways around the issue:
 </ul>
 
 </td></tr>
-<tr><td>2</td><td>
 
-There is a LabVIEW bug preventing the discovery of all libraries needing to be replaced in memory introduced in LabVIEW 2020 SP1 onward. It it takes special circumstances to manifest:
-1. A caller VI just use a dynamic dispatch VI of a child class that does not have it's own implementation,
-1. The caller VI must not reference the parent class directly
-1. The caller VI must be compiled in order for its BD to load when the VI is loaded.
-
-</td><td>
-
-**Fixed by NI**
-
-NI has fixed the issue in a recent patch of LV 2020 SP1 (Released 09-Nov-2021). See the [list of bug fixes](https://www.ni.com/en-us/support/documentation/bugs/20/labview-2020-sp1-bug-fixes.html) bug number `1707381`. 
-
-Update to the most recent patch if you are running into this issue.
-
-</td></tr>
 </table>
